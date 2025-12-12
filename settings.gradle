@@ -1,0 +1,5 @@
+rootProject.name = "patient-management"
+
+include("patient-service")
+include("billing-service")
+include("analytics-service")
